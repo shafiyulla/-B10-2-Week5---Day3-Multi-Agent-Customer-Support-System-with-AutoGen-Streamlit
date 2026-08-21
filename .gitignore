@@ -1,0 +1,15 @@
+# Environment variables / API keys
+.env
+
+# Python virtual environment
+venv/
+ENV/
+env/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit cache and logs
+.streamlit/
